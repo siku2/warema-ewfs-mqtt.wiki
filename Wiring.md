@@ -63,7 +63,7 @@ If you want the device to remain usable or you want to reuse the original case y
 *Back view of the board with all the wiring*
 </p>
 
-This image again shows has red and black dots where the transistor legs are soldered.
+This image again shows red and black dots where the transistor legs are soldered.
 There are holes where you can push the transistor's legs through and after soldering them you can just cut the remainder on the other end.
 You may have to file the legs and or holes a bit in order for them to fit.
 
