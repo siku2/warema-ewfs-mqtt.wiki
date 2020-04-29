@@ -1,3 +1,3 @@
-# [Wiring](Wiring)
-# [Configuration](Configuration)
-# [MQTT](MQTT)
+1. [Wiring](Wiring)
+2. [Configuration](Configuration)
+3. [MQTT](MQTT)
