@@ -1,1 +1,1 @@
-Welcome to the warema-ewfs-mqtt wiki!
+Please check the sidebar on the right for the appropriate page.
