@@ -28,7 +28,8 @@ As the name implies, this controller does a bit more than just controlling the s
 > I can only assume that the "8K" in the name stands for the price because my gosh are all of these things overpriced...
 
 The method shown here still fits in the original box and uses the hole which is already in place on the back of the box for the cables which go to the microcontroller.
-Additionally the device is powered by two [AA batteries](https://en.wikipedia.org/wiki/AA_battery) in series which means it can be powered by the microcontroller's power.
+Additionally the device is powered by two [AA batteries](https://en.wikipedia.org/wiki/AA_battery) in series (which gives it 3 volts). This means it can be powered by the microcontroller's power circuit.
+To do that just connect the positive and neutral to the `3V3` and `GND` pins respectively.
 
 Let's get to the wiring.
 When you open up the device you are greeted with the following view.
@@ -76,12 +77,48 @@ Sorry for the poor colour-coding. I ran out of all other colours.
 The red and black cables are used to give power to the board. My tests showed that it's necessary to power the whole board, you can't just power the buttons.
 It should be possible to reverse this and instead use the batteries to power the microcontroller too, but in my case I wanted to do it this way so I don't have to change batteries all the time.
 
-After you've soldered all the transistors and the power cables you can pull them through the whole on the back of the case. You might want to use heat shrink to keep it nice and tidy.
+After you've soldered all the transistors and the power cables you can pull them through the hole on the back of the case. You might want to use heat shrink to keep it nice and tidy.
 You can close it up, hook it up to the microcontroller and test it. 
+
+## EWFS Hand-held transmitter
+
+<p align="center">
+<img 
+  alt="EWFS Hand-held transmitter"
+  src="https://user-images.githubusercontent.com/16530283/81336930-7598a700-90aa-11ea-9c6d-c0893ed4004e.png"
+  width="256px"
+/>
+</p>
+
+This one is very straightforward with the downside that it's very hard to solder to.
+However, it is actually possible to fit everything in and still be able to close the back.
+
+<p align="center">
+<img 
+  alt="Board Front"
+  src="https://user-images.githubusercontent.com/16530283/81338462-f658a280-90ac-11ea-930b-6ff4791c609e.png"
+  width="512px"
+/>
+<br/>
+*Front view of the board*
+</p>
+
+<p align="center">
+<img 
+  alt="Board Back"
+  src="https://user-images.githubusercontent.com/16530283/81337457-4cc4e180-90ab-11ea-8e7f-fb4a93188b42.png"
+  width="512px"
+/>
+<br/>
+*Back view of the board with all the wiring*
+</p>
+
+It's gonna be really hard to read anything from that... But at least there's a picture.
+Use a Voltmeter to make sure you got the correct points. 
 
 ## Other transmitters
 <img 
-  alt="EWFS Wandsender"
+  alt="EWFS Wall Transmitter"
   src="https://user-images.githubusercontent.com/16530283/80616934-c58bc400-8a41-11ea-9a19-ea09838acc81.png"
   width="150px"
   align="right"
