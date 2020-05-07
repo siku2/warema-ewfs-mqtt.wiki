@@ -13,11 +13,11 @@ It could work without the stop button but that isn't implemented. If you would l
 
 You need a transistor (any old NPN transistor does the trick) for each button, that makes 5 transistors in total.
 
-## EWFS Zeitschaltuhr 8K
+## EWFS Timer 8K
 
 <p align="center">
 <img 
-  alt="EWFS Zeitschaltuhr 8K"
+  alt="EWFS Timer 8K"
   src="https://user-images.githubusercontent.com/16530283/80616742-8e1d1780-8a41-11ea-879e-9d66724669c4.png"
   width="256px"
 />
@@ -95,7 +95,7 @@ Open up the device, identify the buttons on the board, and connect transistor to
 The biggest issue is locating a suitable spot to solder the transistor to.
 
 The buttons in the devices I have seen all share the same positive pole which means you could use the same one for all the buttons.
-If you want to do this you should use a Voltmeter to determine the polarity for each button because some of them are reversed (see the "shutter down" button on the [EWFS Zeitschaltuhr 8K](#ewfs-zeitschaltuhr-8k)).
+If you want to do this you should use a Voltmeter to determine the polarity for each button because some of them are reversed (see the "shutter down" button on the [EWFS Timer 8K](#ewfs-timer-8k)).
 
 If you need any help with the wiring I encourage you to [open an issue] so we can figure it out.
 </p>
